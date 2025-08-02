@@ -1,0 +1,13 @@
+1. Verify the Cart icon is displaying/Clickable and Functional
+2. Verify the added product should be display in card.
+3. Verify the product increase and decrease button should Work properly
+4. Verify the Functionality o user should be able to reback on the product listing page.
+5. Verify the Delete icon should be display on the card page.
+6. Verify the behaviours of the cart once the product is not added.
+7. Verify the Product thumbnail image is appearing on the card page.
+8. Verify the Product price is equal to the product listing or Details Page.
+9. Verify the Breadcrumb is functional on the product page.
+10. Verify the price product price, Once we increase and decrease the product count.
+10. Verify the Checkout CTA button is visitable & Functional on the card page.
+11. verify the Back to Product Hyperlink text is Visitable and Functional 
+12. Verify the count of the product should be increase +1 once the user clicks on + icon.
