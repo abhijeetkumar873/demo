@@ -11,5 +11,3 @@
 10. Verify the Checkout CTA button is visitable & Functional on the card page.
 11. verify the Back to Product Hyperlink text is Visitable and Functional 
 12. Verify the count of the product should be increase +1 once the user clicks on + icon.
-13. New test cases should added properly.
-14. Test case looks fine.
